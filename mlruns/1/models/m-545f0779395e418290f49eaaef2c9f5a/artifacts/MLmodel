@@ -1,0 +1,23 @@
+artifact_path: /home/runner/work/f1-champion-predictor/f1-champion-predictor/mlruns/1/models/m-545f0779395e418290f49eaaef2c9f5a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-545f0779395e418290f49eaaef2c9f5a
+model_size_bytes: 175420
+model_uuid: m-545f0779395e418290f49eaaef2c9f5a
+prompts: null
+run_id: bbdd66920b8f4ee48aa86b0c5b417137
+utc_time_created: '2026-12-07 21:41:20.367602'
